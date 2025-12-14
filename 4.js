@@ -27,3 +27,4 @@ if (b > a) {
     max = c
 }
 console.log("Max number is :",max);
+print
