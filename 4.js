@@ -28,3 +28,4 @@ if (b > a) {
 }
 console.log("Max number is :",max);
 print
+new
